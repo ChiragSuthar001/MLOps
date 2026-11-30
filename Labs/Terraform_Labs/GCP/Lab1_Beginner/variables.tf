@@ -1,7 +1,6 @@
 variable "project_id" {
   type        = string
-  description = "The Google Cloud project id to deploy resources into."
-  default     = "striped-bastion-441813-m9"
+  description = "The Google Cloud project id to deploy resources into. Set it in terraform.tfvars."
 }
 
 variable "region" {
@@ -18,8 +17,8 @@ variable "zone" {
 
 variable "bucket_name" {
   type        = string
-  description = "The name of the GCS bucket to create."
-  default     = "test-bucket-terraform-lab"
+  description = "Globally unique GCS bucket name. Leave empty to use \"<project_id>-terraform-lab\"."
+  default     = ""
 }
 
 variable "artifact_registry_repo" {

@@ -4,11 +4,11 @@ output "artifact_registry_repo" {
 }
 
 output "artifact_registry_image_prefix" {
-  value       = "${var.region}-docker.pkg.dev/${var.project_id}/${var.artifact_registry_repo}"
+  value       = local.artifact_repo_image_prefix
   description = "Artifact Registry image for docker images."
 }
 
 output "bucket_name" {
-  value       = var.bucket_name
+  value       = local.bucket_name
   description = "GCS bucket name for artifacts."
 }
